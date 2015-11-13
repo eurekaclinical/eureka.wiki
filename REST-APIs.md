@@ -59,44 +59,44 @@ Must be an admin user.
 
 ## Job information
 
-## POST /api/protected/jobs
+### POST /api/protected/jobs
 Submits a job. If successful, returns URL representing the job.
 
-## GET /api/protected/jobs/{id}
+### GET /api/protected/jobs/{id}
 Gets the job with the specified numerical unique id.
 
-## GET /api/protected/jobs[?order=asc|desc]
+### GET /api/protected/jobs[?order=asc|desc]
 Gets all jobs for the current user.
 Optionally, specify whether jobs will be returned in ascending or descending order.
 
-## GET /api/protected/jobs/status?jobId=jobId&userId=userId&state=foo&from=bar&to=baz
+### GET /api/protected/jobs/status?jobId=jobId&userId=userId&state=foo&from=bar&to=baz
 Gets all specified jobs.
 
-## GET /api/protected/jobs/{jobId}/stats/{key}
+### GET /api/protected/jobs/{jobId}/stats/{key}
 Gets summary statistics for the specified job.
 
-# File uploads
+## File uploads
 
-## POST /protected/file/upload/{sourceConfigId}/{sourceId}
+### POST /protected/file/upload/{sourceConfigId}/{sourceId}
 Submit a multipart form containing a file with form parameter name file for source config with the specified unique name. The sourceId is a source config-specific identifier for the file.
 
-# Destinations
+## Destinations
 
-## GET /api/protected/destinations[?type=[I2B2,COHORT,PATIENT_SET_SENDER]
+### GET /api/protected/destinations[?type=[I2B2,COHORT,PATIENT_SET_SENDER]
 Gets all data destinations.  Optionally, filter the returned destinations by type (i2b2, cohort, or patient set sender).
 
-## GET /api/protected/destinations/{id}
+### GET /api/protected/destinations/{id}
 Gets the data destination with the specified numerical unique id.
 
-## POST /api/protected/destinations
+### POST /api/protected/destinations
 Create a new data destination.
 Returns nothing.
 
-## PUT /api/protected/destinations
+### PUT /api/protected/destinations
 Updates an existing data destination
 Returns nothing.
 
-## DELETE /api/protected/destinations/{id}
+### DELETE /api/protected/destinations/{id}
 Deletes the data destination with the specified unique numerical id.
 Returns nothing.
 
