@@ -12,22 +12,28 @@ Returns authentication method with the specified unique name
 
 ## Users
 ### GET /api/protected/users
-Returns list of all users
+Returns list of all users.
+Must be an admin user.
 
 ### GET /api/protected/users/byid/{id}
-Returns user with the specified numerical id
+Returns user with the specified numerical id.
+If an admin user, can call with any valid user id.
+If a regular user, can only call with the current user's id.
 
 ### GET /api/protected/users/me
 Returns the currently logged in user
 
 ### POST /api/protected/users
-Creates a new user
+Creates a new user.
+Must be an admin user.
 
 ### POST /api/protected/users/passwordchangerequest
-Submits a password change request
+Submits a password change request for the current user.
 
-### PUT /api/protected/users
-Submits an updated user, gets back a response
+### PUT /api/protected/users/{id}
+Submits an updated user with the specified unique numerical id.
+If an admin user, can call with any valid user id.
+If a regular user, can only call with the current user's id.
 
 ## User account requests
 
