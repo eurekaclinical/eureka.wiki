@@ -50,7 +50,7 @@ Gets the role with the specified numerical id.
 Returns the corresponding role.
 
 ### GET /api/protected/role/list
-Gets a list of all roles
+Gets a list of all roles.
 
 ## Job information
 
