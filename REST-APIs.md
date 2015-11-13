@@ -1,14 +1,3 @@
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <meta http-equiv="Content-Style-Type" content="text/css" />
-  <meta name="generator" content="pandoc" />
-  <title></title>
-  <style type="text/css">
-    code{white-space: pre;}
-  </style>
-</head>
-<body>
 # Supported authentication methods
 ## GET /api/protected/authenticationmethod
 Returns list of authentication methods
