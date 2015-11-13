@@ -46,6 +46,12 @@ If successful, returns the user request's URI and a 302 (CREATED) status code.
 Verifies a previously submitted user account request.
 Returns nothing.
 
+## Password resets
+
+### POST /passwordreset/{username}
+Submits a password reset request for the user with the specified username.
+Returns nothing.
+
 ## User role information
 
 ### GET /api/protected/role/{id}
