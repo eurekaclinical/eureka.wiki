@@ -78,7 +78,7 @@ Gets summary statistics for the specified job.
 # File uploads
 
 ## POST /protected/file/upload/{sourceConfigId}/{sourceId}
-Submit a multipart form containing a file for use with the specified source config. The sourceId is a source config-specific identifier for the file.
+Submit a multipart form containing a file with form parameter name file for source config with the specified unique name. The sourceId is a source config-specific identifier for the file.
 
 # Destinations
 
