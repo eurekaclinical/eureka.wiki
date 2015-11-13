@@ -1,3 +1,5 @@
+# Services layer REST APIs
+
 ## Supported authentication methods
 ### GET /api/protected/authenticationmethod
 Returns list of authentication methods
