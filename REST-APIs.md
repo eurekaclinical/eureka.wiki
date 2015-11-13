@@ -12,98 +12,74 @@
 <table>
 <thead>
 <tr class="header">
-<th align="left">Input</th>
-<th align="left">operation</th>
-<th align="left">Method</th>
 <th align="left">URL</th>
-<th align="left">input Parameters</th>
-<th align="left">Output Parameters</th>
+<th align="left">Method</th>
+<th align="left">Input</th>
+<th align="left">Output</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td align="left">AuthenticationMethodResource</td>
-<td align="left"> </td>
-<td align="left">GET</td>
 <td align="left">/api/protected/authenticationmethod</td>
-<td align="left"> </td>
+<td align="left">GET</td>
+<td align="left"></td>
 <td align="left"> </td>
 </tr>
 <tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
 <td align="left">/api/protected/authenticationmethod/{id}</td>
-<td align="left">Path parameter - ID</td>
-<td align="left"> </td>
+<td align="left">GET</td>
+<td align="left">Path parameter - id</td>
+<td align="left"></td>
 </tr>
 <tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
 <td align="left">/api/protected/authenticationmethod/byname/{name}</td>
+<td align="left">GET</td>
 <td align="left">Path parameter - name</td>
-<td align="left"> </td>
+<td align="left"></td>
 </tr>
 <tr class="even">
 <td align="left"> </td>
 <td align="left"> </td>
 <td align="left"> </td>
 <td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
 </tr>
 <tr class="odd">
-<td align="left">UserResource</td>
-<td align="left">getUsers</td>
-<td align="left">GET</td>
 <td align="left">/api/protected/users</td>
-<td align="left"> </td>
+<td align="left">GET</td>
+<td align="left"></td>
 <td align="left">List&lt;User&gt;</td>
 </tr>
 <tr class="even">
-<td align="left"> </td>
-<td align="left">getUserById</td>
-<td align="left">GET</td>
 <td align="left">/api/protected/users/byid/{id}</td>
+<td align="left">GET</td>
 <td align="left">Path parameter - ID</td>
 <td align="left">User</td>
 </tr>
 <tr class="odd">
-<td align="left"> </td>
-<td align="left">getMe</td>
-<td align="left">GET</td>
 <td align="left">/api/protected/users/me</td>
-<td align="left"> </td>
+<td align="left">GET</td>
+<td align="left"></td>
 <td align="left">User</td>
 </tr>
 <tr class="even">
-<td align="left"> </td>
-<td align="left">addUser</td>
-<td align="left">POST</td>
 <td align="left">/api/protected/users</td>
+<td align="left">POST</td>
 <td align="left">User object</td>
-<td align="left"> </td>
+<td align="left"></td>
 </tr>
 <tr class="odd">
-<td align="left"> </td>
-<td align="left">changePassword</td>
-<td align="left">POST</td>
 <td align="left">/api/protected/users/passwordchangerequest</td>
+<td align="left">POST</td>
 <td align="left">PasswordChangeRequest Object</td>
 <td align="left">void</td>
 </tr>
 <tr class="even">
-<td align="left"> </td>
-<td align="left">putUser</td>
-<td align="left">PUT</td>
 <td align="left">/api/protected/users/</td>
+<td align="left">PUT</td>
 <td align="left">User object</td>
 <td align="left">Response</td>
 </tr>
 <tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
 <td align="left"> </td>
 <td align="left"> </td>
 <td align="left"> </td>
