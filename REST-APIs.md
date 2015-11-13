@@ -15,7 +15,7 @@ Returns authentication method with the specified unique name
 Returns list of all users.
 Must be an admin user.
 
-### GET /api/protected/users/byid/{id}
+### GET /api/protected/users/{id}
 Returns user with the specified numerical id.
 If an admin user, can call with any valid user id.
 If a regular user, can only call with the current user's id.
