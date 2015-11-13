@@ -106,151 +106,51 @@ Returns nothing.
 Deletes the data destination with the specified unique numerical id.
 Returns nothing.
 
+## Frequency types
 
-<tr class="even">
-<td align="left">FrequencyTypeResource</td>
-<td align="left"> </td>
-<td align="left">Get</td>
-<td align="left">/api/protected/frequencytype/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;FrequencyType&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getFrequencyTypesAsc</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/frequencytype/listasc</td>
-<td align="left"> </td>
-<td align="left">List&lt;FrequencyType&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
-<td align="left">/api/protected/frequencytype/id</td>
-<td align="left"> </td>
-<td align="left">FrequencyType</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
-<td align="left">/api/protected/frequencytype/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">FrequencyType</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getDefaultFrequencyType</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/frequencytype/default</td>
-<td align="left"> </td>
-<td align="left">FrequencyType</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">LoginTypeResource</td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">OAuthProviderResource</td>
-<td align="left"> </td>
-<td align="left">GET</td>
-<td align="left">/api/protected/oauthprovider/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;OAuthProvider&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getOAuthProvider</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/oauthprovider/{id}</td>
-<td align="left"> </td>
-<td align="left">OAuthProvider</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getOAuthProviderByName</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/oauthprovider/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">OAuthProvider</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">RelationOperatorResource</td>
-<td align="left">getRelationOperators</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/relationop/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;RelationOperator&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getRelationOperatorsAsc</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/relationop/listasc</td>
-<td align="left"> </td>
-<td align="left">List&lt;RelationOperator&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getRelationOperatorByName</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/relationop/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">RelationOperator</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getDefaultRelationOperator</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/relationop/default</td>
-<td align="left"> </td>
-<td align="left">RelationOperator</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getRelationOperator</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/relationop/{id}</td>
-<td align="left"> </td>
-<td align="left">RelationOperator</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
+### GET /api/protected/frequencytype/list
+Returns a list of possible frequency types.
+
+### GET /api/protected/frequencytype/listasc
+Returns a list of possible frequency types in ascending order.
+
+### GET /api/protected/frequencytype/{id}
+Returns the frequency type with the specified numerical unique id, or a 404 (NOT FOUND) status code if no frequency type exists with the specified id.
+
+### GET /api/protected/frequencytype/byname/{name}
+Returns the frequency type with the specified unique name, or a 404 (NOT FOUND) status code if no frequency type exists with the specified name.
+
+### GET /api/protected/frequencytype/default
+Returns the default frequency type.
+
+## OAuth providers
+
+### GET /api/protected/oauthprovider/list
+Returns a list of the possible OAuth providers.
+
+### GET /api/protected/oauthprovider/{id}
+Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified id.
+
+### GET /api/protected/oauthprovider/byname/{name}
+Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified name.
+
+## Temporal relation operators
+
+### GET /api/protected/relationop/list
+Gets a list of the possible temporal relation operators.
+
+### GET /api/protected/relationop/listasc
+Gets a list of the possible temporal relation operators in rank order.
+
+### GET /api/protected/relationop/byname/{name}
+Returns the temporal relation operator with the specified unique name, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified name.
+
+### GET /api/protected/relationop/default
+Returns the default temporal relation operator.
+
+### GET /api/protected/relationop/{id}
+Returns the temporal relation operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified id.
+
 <tr class="even">
 <td align="left">ThresholdsOperatorResource</td>
 <td align="left">getThresholdsOperators</td>
