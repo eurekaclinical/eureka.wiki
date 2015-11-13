@@ -1,5 +1,5 @@
-# Supported authentication methods
-## GET /api/protected/authenticationmethod
+## Supported authentication methods
+### GET /api/protected/authenticationmethod
 Returns list of authentication methods
 
 ## GET /api/protected/authenticationmethod/{id}
