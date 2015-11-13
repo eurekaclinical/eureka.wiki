@@ -9,130 +9,55 @@
   </style>
 </head>
 <body>
-<table>
-<thead>
-<tr class="header">
-<th align="left">URL</th>
-<th align="left">Method</th>
-<th align="left">Input</th>
-<th align="left">Output</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td align="left">/api/protected/authenticationmethod</td>
-<td align="left">GET</td>
-<td align="left"></td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">/api/protected/authenticationmethod/{id}</td>
-<td align="left">GET</td>
-<td align="left">Path parameter - id</td>
-<td align="left"></td>
-</tr>
-<tr class="odd">
-<td align="left">/api/protected/authenticationmethod/byname/{name}</td>
-<td align="left">GET</td>
-<td align="left">Path parameter - name</td>
-<td align="left"></td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left">/api/protected/users</td>
-<td align="left">GET</td>
-<td align="left"></td>
-<td align="left">List&lt;User&gt;</td>
-</tr>
-<tr class="even">
-<td align="left">/api/protected/users/byid/{id}</td>
-<td align="left">GET</td>
-<td align="left">Path parameter - ID</td>
-<td align="left">User</td>
-</tr>
-<tr class="odd">
-<td align="left">/api/protected/users/me</td>
-<td align="left">GET</td>
-<td align="left"></td>
-<td align="left">User</td>
-</tr>
-<tr class="even">
-<td align="left">/api/protected/users</td>
-<td align="left">POST</td>
-<td align="left">User object</td>
-<td align="left"></td>
-</tr>
-<tr class="odd">
-<td align="left">/api/protected/users/passwordchangerequest</td>
-<td align="left">POST</td>
-<td align="left">PasswordChangeRequest Object</td>
-<td align="left">void</td>
-</tr>
-<tr class="even">
-<td align="left">/api/protected/users/</td>
-<td align="left">PUT</td>
-<td align="left">User object</td>
-<td align="left">Response</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">UserRequestResource</td>
-<td align="left">addUser</td>
-<td align="left">POST</td>
-<td align="left">/api/userrequest/new</td>
-<td align="left">UserRequest object</td>
-<td align="left">void</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">verifyUser</td>
-<td align="left">PUT</td>
-<td align="left">/api/userrequest/verify/</td>
-<td align="left">Path Parameter- verification code</td>
-<td align="left">void</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left">RoleResource</td>
-<td align="left">getRole</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/role/{id}</td>
-<td align="left">Path parameter - ID</td>
-<td align="left">Role</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getRoles()</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/role/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;Role&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
+# Supported authentication methods
+## GET /api/protected/authenticationmethod
+Returns list of authentication methods
+
+## GET /api/protected/authenticationmethod/{id}
+Returns authentication method with the specified numerical id
+
+## GET /api/protected/authenticationmethod/byname/{name}
+Returns authentication method with the specified unique name
+
+# Users
+## GET /api/protected/users
+Returns list of all users
+
+## GET /api/protected/users/byid/{id}
+Returns user with the specified numerical id
+
+## GET /api/protected/users/me
+Returns the currently logged in user
+
+## POST /api/protected/users
+Creates a new user
+
+## POST /api/protected/users/passwordchangerequest
+Submits a password change request
+
+## PUT /api/protected/users
+Submits an updated user, gets back a response
+
+# User account requests
+
+## POST /api/userrequest/new
+Submits a new user request
+
+## PUT /api/userrequest/verify/{verification code}
+Submits verification code as path parameter
+
+# User role information
+
+## GET /api/protected/role/{id}
+Gets the role with the specified numerical id.
+Returns the corresponding role.
+
+## GET /api/protected/role/list
+Gets a list of all roles
+
+# Job information
+
+## 
 <tr class="even">
 <td align="left">JobResource</td>
 <td align="left">submitJob</td>
@@ -637,7 +562,5 @@
 <td align="left">username is the path parameter</td>
 <td align="left">coid</td>
 </tr>
-</tbody>
-</table>
 </body>
 </html>
