@@ -6,7 +6,7 @@
   <title></title>
   <style type="text/css">
     code{white-space: pre;}
-    markdown-body{font-size: 10px;}
+    .markdown-body{font-size: 10px;}
   </style>
 </head>
 <body>
