@@ -6,24 +6,6 @@
   <title></title>
   <style type="text/css">
     code{white-space: pre;} 
-#wiki-body {
-    width: 100%;
-}
-
-#wiki-rightbar {
-    position: absolute;
-    right: -180px;
-    top: 118px;
-    background-color: #fff;
-}
-
-#wiki-rightbar:hover {
-    transform: translateX(-180px);
-    -webkit-transition: all 0.4s;
-    -moz-transition: all 0.4s;
-    transition: all 0.4s;
-    z-index: 20000;
-}
   </style>
 </head>
 <body>
