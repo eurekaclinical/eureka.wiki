@@ -46,9 +46,11 @@ Verifies a previously submitted user account request.
 ### GET /api/protected/role/{id}
 Gets the role with the specified numerical id.
 Returns the corresponding role.
+Must be an admin user.
 
-### GET /api/protected/role/list
+### GET /api/protected/role
 Gets a list of all roles.
+Must be an admin user.
 
 ## Job information
 
