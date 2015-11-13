@@ -6,8 +6,11 @@
   <title></title>
   <style type="text/css">
     code{white-space: pre;} 
-    #wiki-body{width: 100%;}
-    #wiki-rightbar {
+#wiki-body {
+    width: 100%;
+}
+
+#wiki-rightbar {
     position: absolute;
     right: -180px;
     top: 118px;
@@ -21,7 +24,6 @@
     transition: all 0.4s;
     z-index: 20000;
 }
-
   </style>
 </head>
 <body>
