@@ -6,7 +6,6 @@
   <title></title>
   <style type="text/css">
     code{white-space: pre;}
-    td{font-size: 10px;}
   </style>
 </head>
 <body>
