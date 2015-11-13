@@ -37,11 +37,11 @@ If a regular user, can only call with the current user's id.
 
 ## User account requests
 
-### POST /api/userrequest/new
-Submits a new user request
+### POST /api/userrequest
+Submits a new user request.
 
-### PUT /api/userrequest/verify/{verification code}
-Submits verification code as path parameter
+### PUT /api/userrequest/verify/{code}
+Verifies a previously submitted user account request.
 
 ## User role information
 
