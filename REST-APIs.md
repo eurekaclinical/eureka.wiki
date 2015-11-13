@@ -5,7 +5,8 @@
   <meta name="generator" content="pandoc" />
   <title></title>
   <style type="text/css">
-    code{white-space: pre;} 
+    code{white-space: pre;}
+    markdown-body{font-size: 10px;}
   </style>
 </head>
 <body>
