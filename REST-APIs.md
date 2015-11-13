@@ -48,119 +48,45 @@ Gets a list of all roles
 
 ## Job information
 
-## 
-<tr class="even">
-<td align="left">JobResource</td>
-<td align="left">submitJob</td>
-<td align="left">POST</td>
-<td align="left">/api/protected/jobs</td>
-<td align="left">JobSpec Object</td>
-<td align="left">Response</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getJob</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/jobs/{id}</td>
-<td align="left">Path parameter - ID</td>
-<td align="left">Job</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getJobsDesc</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/jobs</td>
-<td align="left">query param - order(optional)</td>
-<td align="left">List&lt;Job&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getJobStats</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/jobs/{jobId}/stats/{key}</td>
-<td align="left">Path parameter - JobId/Key(key can be optional)</td>
-<td align="left">Statistics</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
-<td align="left">/api/protected/jobs/status</td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">FileResource</td>
-<td align="left">upload</td>
-<td align="left">POST</td>
-<td align="left"><strong>/protected/file/upload/{sourceConfigId}/{sourceId}</strong></td>
-<td align="left">SourceConfigId and sourceId are the parameters</td>
-<td align="left">Response</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">DestinationResource</td>
-<td align="left">getDestinations</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/destinations</td>
-<td align="left">Without query paramter it gets all destinations. If we want to filter by type pass in the queryParameter - type(I2B2,COHORT,PATIENT_SET_SENDER)</td>
-<td align="left">List&lt;Destination&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">createDestination</td>
-<td align="left">POST</td>
-<td align="left">/api/protected/destinations</td>
-<td align="left">ETLDestination Object. Based on the type=COHORT/I2B2 the json is mapped to appropriate subtype of ETLDestination</td>
-<td align="left">void</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">updateDestination</td>
-<td align="left">PUT</td>
-<td align="left">/api/protected/destinations</td>
-<td align="left">ETLDestination Object. Based on the type=COHORT/I2B2 the json is mapped to appropriate subtype of ETLDestination</td>
-<td align="left">void</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getDestination</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/destinations/{id}</td>
-<td align="left">Path parameter -ID</td>
-<td align="left">Destination</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">deleteDestination</td>
-<td align="left">DELETE</td>
-<td align="left">/api/protected/destinations/{id}</td>
-<td align="left">Path parameter -ID</td>
-<td align="left">void</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
+## POST /api/protected/jobs
+Submits a job. If successful, returns URL representing the job.
+
+## GET /api/protected/jobs/{id}
+Gets the job with the specified numerical unique id.
+
+## GET /api/protected/jobs[?order=asc|desc]
+Gets all jobs for the current user.
+Optionally, specify whether jobs will be returned in ascending or descending order.
+
+## GET /api/protected/jobs/{jobId}/stats/{key}
+Gets summary statistics for the specified job.
+
+# File uploads
+
+## POST /protected/file/upload/{sourceConfigId}/{sourceId}
+Submit a multipart form containing a file for use with the specified source config. The sourceId is a source config-specific identifier for the file.
+
+# Destinations
+
+## GET /api/protected/destinations[?type=[I2B2,COHORT,PATIENT_SET_SENDER]
+Gets all data destinations.  Optionally, filter the returned destinations by type (i2b2, cohort, or patient set sender).
+
+## GET /api/protected/destinations/{id}
+Gets the data destination with the specified numerical unique id.
+
+## POST /api/protected/destinations
+Create a new data destination.
+Returns nothing.
+
+## PUT /api/protected/destinations
+Updates an existing data destination
+Returns nothing.
+
+## DELETE /api/protected/destinations/{id}
+Deletes the data destination with the specified unique numerical id.
+Returns nothing.
+
+
 <tr class="even">
 <td align="left">FrequencyTypeResource</td>
 <td align="left"> </td>
