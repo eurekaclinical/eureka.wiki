@@ -2,49 +2,49 @@
 ### GET /api/protected/authenticationmethod
 Returns list of authentication methods
 
-## GET /api/protected/authenticationmethod/{id}
+### GET /api/protected/authenticationmethod/{id}
 Returns authentication method with the specified numerical id
 
-## GET /api/protected/authenticationmethod/byname/{name}
+### GET /api/protected/authenticationmethod/byname/{name}
 Returns authentication method with the specified unique name
 
-# Users
-## GET /api/protected/users
+## Users
+### GET /api/protected/users
 Returns list of all users
 
-## GET /api/protected/users/byid/{id}
+### GET /api/protected/users/byid/{id}
 Returns user with the specified numerical id
 
-## GET /api/protected/users/me
+### GET /api/protected/users/me
 Returns the currently logged in user
 
-## POST /api/protected/users
+### POST /api/protected/users
 Creates a new user
 
-## POST /api/protected/users/passwordchangerequest
+### POST /api/protected/users/passwordchangerequest
 Submits a password change request
 
-## PUT /api/protected/users
+### PUT /api/protected/users
 Submits an updated user, gets back a response
 
-# User account requests
+## User account requests
 
-## POST /api/userrequest/new
+### POST /api/userrequest/new
 Submits a new user request
 
-## PUT /api/userrequest/verify/{verification code}
+### PUT /api/userrequest/verify/{verification code}
 Submits verification code as path parameter
 
-# User role information
+## User role information
 
-## GET /api/protected/role/{id}
+### GET /api/protected/role/{id}
 Gets the role with the specified numerical id.
 Returns the corresponding role.
 
-## GET /api/protected/role/list
+### GET /api/protected/role/list
 Gets a list of all roles
 
-# Job information
+## Job information
 
 ## 
 <tr class="even">
