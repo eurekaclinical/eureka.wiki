@@ -3,10 +3,10 @@
 Returns list of authentication methods
 
 ### GET /api/protected/authenticationmethod/{id}
-Returns authentication method with the specified numerical id
+Returns authentication method with the specified numerical id, or a 404 (NOT FOUND) status code if no authentication method exists with the specified id.
 
 ### GET /api/protected/authenticationmethod/byname/{name}
-Returns authentication method with the specified unique name
+Returns authentication method with the specified unique name, or a 404 (NOT FOUND) status code if no authentication method exists with the specified name.
 
 ## Users
 ### GET /api/protected/users
@@ -14,37 +14,42 @@ Returns list of all users.
 Must be an admin user.
 
 ### GET /api/protected/users/{id}
-Returns user with the specified numerical id.
+Returns user with the specified numerical id, or a 404 (NOT FOUND) status code if no user exists with the specified id.
 If an admin user, can call with any valid user id.
-If a regular user, can only call with the current user's id.
+If a regular user, can only call with the current user's id, or returns the 403 (FORBIDDEN) status code.
 
 ### GET /api/protected/users/me
-Returns the currently logged in user
+Returns the currently logged in user.
 
 ### POST /api/protected/users
 Creates a new user.
+If successful, returns the created user's URI and a 302 (CREATED) status code.
 Must be an admin user.
 
 ### POST /api/protected/users/passwordchangerequest
 Submits a password change request for the current user.
+Returns nothing.
 
 ### PUT /api/protected/users/{id}
 Submits an updated user with the specified unique numerical id.
 If an admin user, can call with any valid user id.
 If a regular user, can only call with the current user's id.
+Returns nothing.
 
 ## User account requests
 
 ### POST /api/userrequest
 Submits a new user request.
+If successful, returns the user request's URI and a 302 (CREATED) status code.
 
 ### PUT /api/userrequest/verify/{code}
 Verifies a previously submitted user account request.
+Returns nothing.
 
 ## User role information
 
 ### GET /api/protected/role/{id}
-Gets the role with the specified numerical id.
+Gets the role with the specified numerical id, or a 404 (NOT FOUND) status code if no role exists with the specified id.
 Returns the corresponding role.
 Must be an admin user.
 
@@ -63,6 +68,9 @@ Gets the job with the specified numerical unique id.
 ## GET /api/protected/jobs[?order=asc|desc]
 Gets all jobs for the current user.
 Optionally, specify whether jobs will be returned in ascending or descending order.
+
+## GET /api/protected/jobs/status?jobId=jobId&userId=userId&state=foo&from=bar&to=baz
+Gets all specified jobs.
 
 ## GET /api/protected/jobs/{jobId}/stats/{key}
 Gets summary statistics for the specified job.
