@@ -76,7 +76,7 @@ Gets all jobs for the current user.
 Optionally, specify whether jobs will be returned in ascending or descending order.
 
 ### GET /api/protected/jobs/status?jobId=jobId&userId=userId&state=foo&from=bar&to=baz
-Gets all specified jobs.
+Gets all jobs for the current user, optionally filtered by job id, user id, state and/or date range (from date, to date).
 
 ### GET /api/protected/jobs/{jobId}/stats/{key}
 Gets summary statistics for the specified job.
@@ -84,15 +84,15 @@ Gets summary statistics for the specified job.
 ## File uploads
 
 ### POST /protected/file/upload/{sourceConfigId}/{sourceId}
-Submit a multipart form containing a file with form parameter name file for source config with the specified unique name. The sourceId is a source config-specific identifier for the file.
+Submit a multipart form containing a file with form parameter name file for source config with the specified unique name (sourceConfigId). The sourceId is a source config-specific identifier for the file.
 
 ## Destinations
 
 ### GET /api/protected/destinations[?type=[I2B2,COHORT,PATIENT_SET_SENDER]
-Gets all data destinations.  Optionally, filter the returned destinations by type (i2b2, cohort, or patient set sender).
+Gets all data destinations visible to the current user.  Optionally, filter the returned destinations by type (I2B2=i2b2 database destination, COHORT=cohort specified in the cohorts screens, PATIENT_SET_SENDER=patient set sender for the i2b2 patient set sender plugin).
 
 ### GET /api/protected/destinations/{id}
-Gets the data destination with the specified numerical unique id.
+Gets the data destination with the specified unique name (id), if it is visible to the current user.
 
 ### POST /api/protected/destinations
 Create a new data destination.
