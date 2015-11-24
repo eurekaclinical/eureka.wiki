@@ -238,6 +238,9 @@ Gets the requested system concept with the specified key or the 404 (NOT FOUND) 
 ### GET /api/protected/systemelement/propsearch/{searchKey}
 Gets the system concepts with the specified text in their display name, case insensitive.
 
+### GET /api/protected/systemelement/search/{searchKey}
+Gets a list of the keys of the system concepts with the specified text in their display name, case insensitive.
+
 ## Password reset
 
 ###POST /api/passwordresetrequest/{username}
