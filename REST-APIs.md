@@ -192,47 +192,22 @@ Returns the time unit with the specified unique name, or a 404 (NOT FOUND) statu
 
 ## Source configs
 
+### GET /api/protected/sourceconfig
+Gets a list of the available source configurations.
 
-<tr class="even">
-<td align="left">SourceConfigResource</td>
-<td align="left">getSourceConfigs</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/sourceconfig</td>
-<td align="left"> </td>
-<td align="left">List&lt;SourceConfig&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getSourceConfig</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/sourceconfig/{id}</td>
-<td align="left"> </td>
-<td align="left">SourceConfig</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getSourceConfigParams</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/sourceconfig/parameters/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;SourceConfigParams&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left">GET</td>
-<td align="left">/api/protected/sourceconfig/parameters/{id}</td>
-<td align="left"> </td>
-<td align="left">SourceConfigParams</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
+### GET /api/protected/sourceconfig/{id}
+Returns the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
+
+### GET /api/protected/sourceconfig/parameters/list
+Gets a list of the available source configurations' parameter names and values.
+
+### GET /api/protected/sourceconfig/parameters/{id}
+Returns the parameter names and values for the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
+
+## Data elements
+
+### GET /api/protected/dataelement[?summarize=yes|no]
+
 <tr class="odd">
 <td align="left">DataelementResource</td>
 <td align="left">getUserElements</td>
