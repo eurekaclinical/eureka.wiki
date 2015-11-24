@@ -204,105 +204,40 @@ Gets a list of the available source configurations' parameter names and values.
 ### GET /api/protected/sourceconfig/parameters/{id}
 Returns the parameter names and values for the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
 
-## Data elements
+## User-defined concepts
 
 ### GET /api/protected/dataelement[?summarize=yes|no]
+Returns the concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
 
-<tr class="odd">
-<td align="left">DataelementResource</td>
-<td align="left">getUserElements</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/dataelement/</td>
-<td align="left">Query parameter to summarize</td>
-<td align="left">List&lt;DataElement&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getUserElement</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/dataelement/{key}</td>
-<td align="left">Path Parameter -Key, Query parameter-summarize</td>
-<td align="left">DataElement</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">SaveUserElement</td>
-<td align="left">POST</td>
-<td align="left">/api/protected/dataelement/</td>
-<td align="left">DataElement Object</td>
-<td align="left">void</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">UpdateUserElement</td>
-<td align="left">PUT</td>
-<td align="left">/api/protected/dataelement</td>
-<td align="left">DataElement Object</td>
-<td align="left">void</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">DeleteUserElement</td>
-<td align="left">DELETE</td>
-<td align="left">/api/protected/dataelement/{userId}/{key}</td>
-<td align="left">Check if {key} can be the only path parameter</td>
-<td align="left">void</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left">SystemDataElementResource</td>
-<td align="left">getSystemElements</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/systemelement</td>
-<td align="left"> </td>
-<td align="left">List&lt;SystemElement&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getSystemElement</td>
-<td align="left">POST</td>
-<td align="left">/api/protected/systemelement</td>
-<td align="left">-@FormParam(&quot;key&quot;) List&lt;String&gt; inKeys, Formparam-summarize</td>
-<td align="left">List&lt;SystemElement&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getSystemElement</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/systemelement/{key}</td>
-<td align="left"> </td>
-<td align="left">SystemElement</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getSystemElementSearchResults</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/systemelement/propsearch/{searchKey}</td>
-<td align="left">SearchKey Is the path Parameter</td>
-<td align="left">List&lt;SystemElement&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="even">
-<td align="left">PasswordResetResource</td>
-<td align="left">resetPassword</td>
-<td align="left">POST</td>
-<td align="left">/api/passwordresetrequest/{username}</td>
-<td align="left">username is the path parameter</td>
-<td align="left">coid</td>
-</tr>
-</body>
-</html>
+### GET /api/protected/dataelement/{key}[?summarize=yes|no]
+Returns the concept with the specified key, or the 404 (NOT FOUND) status code if no such concept exists. Optionally, return each concept in a summarized form suitable for listing.
+
+### POST /api/protected/dataelement
+Creates a new concept.
+
+### PUT /api/protected/dataelement
+Saves an existing concept.
+
+### DELETE /api/protected/dataelement/{userId}/{key}
+Deletes the specified concept.
+
+## System concepts
+
+### GET /api/protected/systemelement
+Returns the system concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
+
+### POST /api/protected/systemelement
+Form parameters:
+* key: The keys of the system concepts of interest (optional). If omitted, all system concepts are returned (same behavior as the corresponding GET call with the same path).
+* summarize: yes or no if you want returned concepts in a summarized form suitable for listing (optional).
+Returns the requested system concepts that are accessible by the current user. Optionally, returns each concept in a summarized form suitable for listing.
+
+### GET /api/protected/systemelement/{key}
+Gets the requested system concept with the specified key or the 404 (NOT FOUND) status code if no such system concept exists and is accessible to the current user. 
+
+### GET /api/protected/systemelement/propsearch/{searchKey}
+Searches for the system concepts with the specified text in their display name, case insensitive.
+
+## Password reset
+POST /api/passwordresetrequest/{username}
+Resets the password for the user with the specified unique username.
