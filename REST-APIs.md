@@ -239,5 +239,6 @@ Gets the requested system concept with the specified key or the 404 (NOT FOUND) 
 Gets the system concepts with the specified text in their display name, case insensitive.
 
 ## Password reset
-POST /api/passwordresetrequest/{username}
+
+###POST /api/passwordresetrequest/{username}
 Resets the password for the user with the specified unique username.
