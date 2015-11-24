@@ -115,7 +115,7 @@ Returns a list of possible frequency types.
 Returns a list of possible frequency types in ascending order.
 
 ### GET /api/protected/frequencytype/{id}
-Returns the frequency type with the specified numerical unique id, or a 404 (NOT FOUND) status code if no frequency type exists with the specified id.
+Returns the frequency type with the specified numerical unique id, or a 404 (NOT FOUND) status code if no frequency type with the specified id is supported.
 
 ### GET /api/protected/frequencytype/byname/{name}
 Returns the frequency type with the specified unique name, or a 404 (NOT FOUND) status code if no frequency type exists with the specified name.
@@ -129,7 +129,7 @@ Returns the default frequency type.
 Returns a list of the possible OAuth providers.
 
 ### GET /api/protected/oauthprovider/{id}
-Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified id.
+Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider with the specified id is supported.
 
 ### GET /api/protected/oauthprovider/byname/{name}
 Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified name.
@@ -143,13 +143,15 @@ Gets a list of the possible temporal relation operators.
 Gets a list of the possible temporal relation operators in rank order.
 
 ### GET /api/protected/relationop/byname/{name}
-Returns the temporal relation operator with the specified unique name, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified name.
+Returns the temporal relation operator with the specified unique name, or a 404 (NOT FOUND) status code if no temporal relation operator with the specified name is supported.
 
 ### GET /api/protected/relationop/default
 Returns the default temporal relation operator.
 
 ### GET /api/protected/relationop/{id}
 Returns the temporal relation operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified id.
+
+## Value threshold operators
 
 ### GET /api/protected/thresholdsop/list
 Gets a list of the supported value threshold operators.
@@ -158,89 +160,39 @@ Gets a list of the supported value threshold operators.
 Returns the value threshold operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified id.
 
 ### GET /api/protected/thresholdsop/byname/{name}
-Returns the value threshold operator with the specified unique name, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified name.
+Returns the value threshold operator with the specified unique name, or a 404 (NOT FOUND) status code if no value threshold operator with the specified name is supported.
+
+## Value comparators
+
+### GET /api/protected/valuecomps/list
+Gets a list of the supported value comparators.
+
+### GET /api/protected/valuecomps/listasc
+Gets a list of the supported value comparator operators in rank order.
+
+### GET /api/protected/valuecomps/{id}
+Returns the value comparator operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value comparator operator exists with the specified id.
+
+### GET /api/protected/valuecomps/byname/{name}
+Returns the value comparator operator with the specified unique name, or a 404 (NOT FOUND) status code if no value comparator operator with the specified name is supported.
+
+## Time units
+
+### GET /api/protected/timeunit/list
+Gets a list of the supported time units.
+
+### GET /api/protected/timeunit/listasc
+Gets a list of the supported time units in rank order.
+
+### GET /api/protected/timeunit/{id}
+Returns the time unit with the specified numerical unique id, or a 404 (NOT FOUND) status code if no time unit exists with the specified id.
+
+### GET /api/protected/timeunit/byname/{name}
+Returns the time unit with the specified unique name, or a 404 (NOT FOUND) status code if no time unit with the specified name is supported.
+
+## Source configs
 
 
-<tr class="even">
-<td align="left">ValueComparatorResource</td>
-<td align="left">getValueComparators</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/valuecomps/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;ValueComparator&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getValueComparatorsAsc</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/valuecomps/listasc</td>
-<td align="left"> </td>
-<td align="left">List&lt;ValueComparator&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getValueComparator</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/valuecomps/{id}</td>
-<td align="left"> </td>
-<td align="left">ValueComparator</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getValueComparatorByName</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/valuecomps/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">ValueComparator</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
-<tr class="odd">
-<td align="left">TimeUnitResource</td>
-<td align="left">getTimeUnits</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/timeunit/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;TimeUnit&gt;</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getTimeUnitsAsc</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/timeunit/listasc</td>
-<td align="left"> </td>
-<td align="left">List&lt;TimeUnit&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getTimeUnit</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/timeunit/{id}</td>
-<td align="left"> </td>
-<td align="left">TimeUnit</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getTimeUnitByName</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/timeunit/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">TimeUnit</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
 <tr class="even">
 <td align="left">SourceConfigResource</td>
 <td align="left">getSourceConfigs</td>
