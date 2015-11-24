@@ -1,3 +1,5 @@
+The page documents the REST API calls for the Eureka! Services layer.
+
 ## Supported authentication methods
 ### GET /api/protected/authenticationmethod
 Returns list of authentication methods
