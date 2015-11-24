@@ -224,11 +224,11 @@ Deletes the specified concept.
 ## System concepts
 
 ### GET /api/protected/systemelement
-Returns the system concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
+Returns the top-level system concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
 
 ### POST /api/protected/systemelement
 Form parameters:
-* key: The keys of the system concepts of interest (optional). If omitted, all system concepts are returned (same behavior as the corresponding GET call with the same path).
+* key: The keys of the system concepts of interest (optional). If omitted, the empty list is returned.
 * summarize: yes or no if you want returned concepts in a summarized form suitable for listing (optional).
 Returns the requested system concepts that are accessible by the current user. Optionally, returns each concept in a summarized form suitable for listing.
 
@@ -236,7 +236,7 @@ Returns the requested system concepts that are accessible by the current user. O
 Gets the requested system concept with the specified key or the 404 (NOT FOUND) status code if no such system concept exists and is accessible to the current user. 
 
 ### GET /api/protected/systemelement/propsearch/{searchKey}
-Searches for the system concepts with the specified text in their display name, case insensitive.
+Gets the system concepts with the specified text in their display name, case insensitive.
 
 ## Password reset
 POST /api/passwordresetrequest/{username}
