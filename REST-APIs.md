@@ -151,38 +151,16 @@ Returns the default temporal relation operator.
 ### GET /api/protected/relationop/{id}
 Returns the temporal relation operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified id.
 
-<tr class="even">
-<td align="left">ThresholdsOperatorResource</td>
-<td align="left">getThresholdsOperators</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/thresholdsop/list</td>
-<td align="left"> </td>
-<td align="left">List&lt;ThresholdsOperator&gt;</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left">getThresholdsOperator</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/thresholdsop/{id}</td>
-<td align="left"> </td>
-<td align="left">ThresholdsOperator</td>
-</tr>
-<tr class="even">
-<td align="left"> </td>
-<td align="left">getThresholdsOperatorByName</td>
-<td align="left">GET</td>
-<td align="left">/api/protected/thresholdsop/byname/{name}</td>
-<td align="left"> </td>
-<td align="left">ThresholdsOperator</td>
-</tr>
-<tr class="odd">
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-<td align="left"> </td>
-</tr>
+### GET /api/protected/thresholdsop/list
+Gets a list of the supported value threshold operators.
+
+### GET /api/protected/thresholdsop/{id}
+Returns the value threshold operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified id.
+
+### GET /api/protected/thresholdsop/byname/{name}
+Returns the value threshold operator with the specified unique name, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified name.
+
+
 <tr class="even">
 <td align="left">ValueComparatorResource</td>
 <td align="left">getValueComparators</td>
