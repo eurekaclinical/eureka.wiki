@@ -110,48 +110,36 @@ Returns nothing.
 
 ## Frequency types
 
-### GET /api/protected/frequencytype/list
-Returns a list of possible frequency types.
-
-### GET /api/protected/frequencytype/listasc
+### GET /api/protected/frequencytypes
 Returns a list of possible frequency types in ascending order.
 
-### GET /api/protected/frequencytype/{id}
+### GET /api/protected/frequencytypes/{id}
 Returns the frequency type with the specified numerical unique id, or a 404 (NOT FOUND) status code if no frequency type with the specified id is supported.
 
-### GET /api/protected/frequencytype/byname/{name}
+### GET /api/protected/frequencytypes/byname/{name}
 Returns the frequency type with the specified unique name, or a 404 (NOT FOUND) status code if no frequency type exists with the specified name.
-
-### GET /api/protected/frequencytype/default
-Returns the default frequency type.
 
 ## OAuth providers
 
-### GET /api/protected/oauthprovider/list
+### GET /api/protected/oauthproviders
 Returns a list of the possible OAuth providers.
 
-### GET /api/protected/oauthprovider/{id}
+### GET /api/protected/oauthproviders/{id}
 Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider with the specified id is supported.
 
-### GET /api/protected/oauthprovider/byname/{name}
+### GET /api/protected/oauthproviders/byname/{name}
 Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified name.
 
 ## Temporal relation operators
 
-### GET /api/protected/relationop/list
-Gets a list of the possible temporal relation operators.
-
-### GET /api/protected/relationop/listasc
+### GET /api/protected/relationops
 Gets a list of the possible temporal relation operators in rank order.
 
-### GET /api/protected/relationop/byname/{name}
-Returns the temporal relation operator with the specified unique name, or a 404 (NOT FOUND) status code if no temporal relation operator with the specified name is supported.
-
-### GET /api/protected/relationop/default
-Returns the default temporal relation operator.
-
-### GET /api/protected/relationop/{id}
+### GET /api/protected/relationops/{id}
 Returns the temporal relation operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no temporal relation operator exists with the specified id.
+
+### GET /api/protected/relationops/byname/{name}
+Returns the temporal relation operator with the specified unique name, or a 404 (NOT FOUND) status code if no temporal relation operator with the specified name is supported.
 
 ## Value threshold operators
 
@@ -166,11 +154,8 @@ Returns the value threshold operator with the specified unique name, or a 404 (N
 
 ## Value comparators
 
-### GET /api/protected/valuecomps/list
-Gets a list of the supported value comparators.
-
-### GET /api/protected/valuecomps/listasc
-Gets a list of the supported value comparator operators in rank order.
+### GET /api/protected/valuecomps
+Gets a list of the supported value comparators in rank order.
 
 ### GET /api/protected/valuecomps/{id}
 Returns the value comparator operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value comparator operator exists with the specified id.
@@ -180,16 +165,13 @@ Returns the value comparator operator with the specified unique name, or a 404 (
 
 ## Time units
 
-### GET /api/protected/timeunit/list
-Gets a list of the supported time units.
-
-### GET /api/protected/timeunit/listasc
+### GET /api/protected/timeunits
 Gets a list of the supported time units in rank order.
 
-### GET /api/protected/timeunit/{id}
+### GET /api/protected/timeunits/{id}
 Returns the time unit with the specified numerical unique id, or a 404 (NOT FOUND) status code if no time unit exists with the specified id.
 
-### GET /api/protected/timeunit/byname/{name}
+### GET /api/protected/timeunits/byname/{name}
 Returns the time unit with the specified unique name, or a 404 (NOT FOUND) status code if no time unit with the specified name is supported.
 
 ## Source configs
