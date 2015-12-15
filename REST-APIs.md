@@ -1,13 +1,13 @@
 The page documents the REST API calls for the Eureka! Services layer.
 
 ## Supported authentication methods
-### GET /api/protected/authenticationmethod
+### GET /api/protected/authenticationmethods
 Returns list of authentication methods
 
-### GET /api/protected/authenticationmethod/{id}
+### GET /api/protected/authenticationmethods/{id}
 Returns authentication method with the specified numerical id, or a 404 (NOT FOUND) status code if no authentication method exists with the specified id.
 
-### GET /api/protected/authenticationmethod/byname/{name}
+### GET /api/protected/authenticationmethods/byname/{name}
 Returns authentication method with the specified unique name, or a 404 (NOT FOUND) status code if no authentication method exists with the specified name.
 
 ## Users
@@ -56,12 +56,12 @@ Returns nothing.
 
 ## User role information
 
-### GET /api/protected/role/{id}
+### GET /api/protected/roles/{id}
 Gets the role with the specified numerical id, or a 404 (NOT FOUND) status code if no role exists with the specified id.
 Returns the corresponding role.
 Must be an admin user.
 
-### GET /api/protected/role
+### GET /api/protected/roles
 Gets a list of all roles.
 Must be an admin user.
 
