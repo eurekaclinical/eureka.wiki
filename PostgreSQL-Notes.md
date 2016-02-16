@@ -1,0 +1,17 @@
+#PostgreSQL Notes
+
+Here are some things we learned about adding PostgreSQL support to Eureka.
+
+##The @Lob annotation causes problems
+The @Lob annotation is required by Oracle for CLOB and BLOB fields, but when used with PostgreSQL, SELECT statements that access those fields must be wrapped in an explicit transaction. If you don't you get:
+```
+org.hibernate.HibernateException: Unable to access lob stream
+```
+and then
+```
+org.postgresql.util.PSQLException: Large Objects may not be used in auto-commit mode.
+```
+Hence, the oddly placed `@Transactional` annotations in Eureka that don't seem to be needed because no database entities are modified.
+
+##Schema validation failures and Hibernate versions < 5
+In PostgreSQL, there is no concept of privileges to access a schema's DDL. If you have a user account on the database, you can view the DDL of every schema in that database. This impacts older versions of Hibernate. During table validation, it used to pick the first schema it found with that table. If you have multiple schemas with the same table name, there's a chance it would pick the wrong table and cause a validation failure. Hibernate version 5 adheres to the user's default schema, which is set client-side with the `currentSchema` JDBC URL parameter.
