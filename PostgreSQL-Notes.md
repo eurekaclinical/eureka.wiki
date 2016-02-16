@@ -13,5 +13,5 @@ org.postgresql.util.PSQLException: Large Objects may not be used in auto-commit 
 ```
 Hence, the oddly placed `@Transactional` annotations in Eureka that don't seem to be needed because no database entities are modified.
 
-##Schema validation failures and Hibernate versions < 5
+##Schema validation and Hibernate versions < 5
 In PostgreSQL, there is no concept of privileges to access a schema's DDL. If you have a user account on the database, you can view the DDL of every schema in that database. This impacts older versions of Hibernate. During table validation, it used to pick the first schema it found with that table. If you have multiple schemas with the same table name, there's a chance it would pick the wrong table and cause a validation failure. Hibernate version 5 adheres to the user's default schema, which is set client-side with the `currentSchema` JDBC URL parameter.
