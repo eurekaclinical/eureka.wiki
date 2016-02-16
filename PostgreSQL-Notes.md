@@ -1,6 +1,6 @@
-Here are some things we learned while adding PostgreSQL support to Eureka.
+Here are some things we learned while adding PostgreSQL support to Eureka. Eureka uses JPA for its persistence layer and liquibase changelogs to create and update its database schemas. Even though we were careful to avoid JPA annotations and liquibase changelogs that are not cross-platform, we still ran into significant issues. JPA remains a leaky abstraction, unfortunately.
 
-#The @Lob annotation causes problems
+#The @Lob annotation
 The @Lob annotation is required by Oracle for CLOB and BLOB fields, but when used with PostgreSQL, SELECT statements that access those fields must be wrapped in an explicit transaction. If you don't you get:
 ```
 org.hibernate.HibernateException: Unable to access lob stream
