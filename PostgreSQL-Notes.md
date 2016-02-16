@@ -1,4 +1,4 @@
-Here are some things we learned about adding PostgreSQL support to Eureka.
+Here are some things we learned while adding PostgreSQL support to Eureka.
 
 #The @Lob annotation causes problems
 The @Lob annotation is required by Oracle for CLOB and BLOB fields, but when used with PostgreSQL, SELECT statements that access those fields must be wrapped in an explicit transaction. If you don't you get:
