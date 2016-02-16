@@ -16,3 +16,6 @@ In PostgreSQL, there is no concept of privileges to access a schema's DDL. If yo
 
 #Temporary tables
 It seems every major database system handles temporary tables differently. Oracle makes you create the table in your DDL up front, but it's always there even across database shutdowns (it gets cleared out either at the end of a session or a transaction, and each session or transaction has its own instance of the table). H2 makes you create the table anew every time you start the database. PostgreSQL makes you create the table anew at the start every session, and it vanishes at the end of the session. To the application developer targeting multiple of these databases, this means you have to sprinkle temp table creation statements all over the place.
+
+#Boolean columns
+PostgreSQL has a boolean column type. Oracle doesn't. In our CAS module, we use the built-in JDBC account repository, for which you specify a hand-crafted SQL statement to fetch a user's password. We originally targeted Oracle, and part of the WHERE clause checked if the user is active, like `WHERE ACTIVE = 1`. This clause doesn't parse in PostgreSQL because `1` is not 'truthy'. PostgreSQL wants `true` or `false` there. We ended up implementing a custom bean that checks the database product name/driver name and uses a different SQL statement if a PostgreSQL database is found.
