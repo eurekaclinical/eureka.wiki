@@ -13,3 +13,6 @@ Hence, the oddly placed `@Transactional` annotations in Eureka that don't seem t
 
 #Schema validation and Hibernate versions < 5
 In PostgreSQL, there is no concept of privileges to access a schema's DDL. If you have a user account on the database, you can view the DDL of every schema in that database. This impacts older versions of Hibernate. During table validation, it used to pick the first schema it found with that table. If you have multiple schemas with the same table name, there's a chance it would pick the wrong table and cause a validation failure. Hibernate version 5 adheres to the user's default schema, which is set client-side with the `currentSchema` JDBC URL parameter.
+
+#Temporary tables
+It seems every major database system handles temporary tables differently. Oracle makes you create the table in your DDL up front, but it's always there even across database shutdowns (it gets cleared out either at the end of a session or a transaction, and each session or transaction has its own instance of the table). H2 makes you create the table anew every time you start the database. PostgreSQL makes you create the table anew at the start every session, and it vanishes at the end of the session. To the application developer targeting multiple of these databases, this means you have to sprinkle temp table creation statements all over the place.
