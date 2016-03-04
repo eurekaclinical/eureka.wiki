@@ -143,13 +143,13 @@ Returns the temporal relation operator with the specified unique name, or a 404 
 
 ## Value threshold operators
 
-### GET /api/protected/thresholdsop/list
+### GET /api/protected/thresholdsops
 Gets a list of the supported value threshold operators.
 
-### GET /api/protected/thresholdsop/{id}
+### GET /api/protected/thresholdsops/{id}
 Returns the value threshold operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified id.
 
-### GET /api/protected/thresholdsop/byname/{name}
+### GET /api/protected/thresholdsops/byname/{name}
 Returns the value threshold operator with the specified unique name, or a 404 (NOT FOUND) status code if no value threshold operator with the specified name is supported.
 
 ## Value comparators
