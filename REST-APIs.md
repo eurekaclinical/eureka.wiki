@@ -190,19 +190,19 @@ Returns the parameter names and values for the source configuration with the spe
 
 ## User-defined concepts
 
-### GET /api/protected/dataelement[?summarize=yes|no]
+### GET /api/protected/phenotypes[?summarize=yes|no]
 Returns the concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
 
-### GET /api/protected/dataelement/{key}[?summarize=yes|no]
+### GET /api/protected/phenotypes/{key}[?summarize=yes|no]
 Returns the concept with the specified key, or the 404 (NOT FOUND) status code if no such concept exists. Optionally, return each concept in a summarized form suitable for listing.
 
-### POST /api/protected/dataelement
+### POST /api/protected/phenotypes
 Creates a new concept.
 
-### PUT /api/protected/dataelement
+### PUT /api/protected/phenotypes
 Saves an existing concept.
 
-### DELETE /api/protected/dataelement/{userId}/{key}
+### DELETE /api/protected/phenotypes/{userId}/{key}
 Deletes the specified concept.
 
 ## System concepts
