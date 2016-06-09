@@ -83,6 +83,9 @@ Gets all jobs for the current user, optionally filtered by job id, user id, stat
 ### GET /api/protected/jobs/{jobId}/stats/{key}
 Gets summary statistics for the specified job.
 
+### GET /api/protected/jobs/latest
+Gets the latest submitted job for the user.
+
 ## File uploads
 
 ### POST /protected/file/upload/{sourceConfigId}/{sourceId}
