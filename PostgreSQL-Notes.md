@@ -19,3 +19,6 @@ It seems every major database system handles temporary tables differently. Oracl
 
 #Boolean columns
 PostgreSQL has a boolean column type. Oracle doesn't. In our CAS module, we use the built-in JDBC account repository, for which you specify a hand-crafted SQL statement to fetch a user's password. We originally targeted Oracle, and part of the WHERE clause checked if the user is active, like `WHERE ACTIVE = 1`. This clause doesn't parse in PostgreSQL because `1` is not 'truthy'. PostgreSQL wants `true` or `false` there. We ended up implementing a custom bean that checks the database product name/driver name and uses a different SQL statement if a PostgreSQL database is found.
+
+#Optimization
+See https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server for optimizing a Postgresql installation.
