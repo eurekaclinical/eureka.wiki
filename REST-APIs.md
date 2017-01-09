@@ -8,13 +8,18 @@ Returns the corresponding role.
 Must be an admin user.
 #### Example:
 #### URL: 
-https://localhost:8443/eureka-services/api/protected/roles
+https://localhost:8443/eureka-services/api/protected/roles/1
 #### Return: 
-[{"id":1,"name":"researcher"},{"id":2,"name":"admin"}]
+{"id":1,"name":"researcher"}
 
 ### GET /api/protected/roles
 Gets a list of all roles.
 Must be an admin user.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/roles
+#### Return: 
+[{"id":1,"name":"researcher"},{"id":2,"name":"admin"}]
 
 ## Job information
 
