@@ -2,7 +2,7 @@ The page documents the REST API calls for the Eureka! Services layer.
 
 ## Supported authentication methods 
 ### GET /api/protected/authenticationmethods
-Returns a list of authentication methods
+Returns a list of authentication methods.
 #### Example:
 #### URL:    
 https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods
@@ -24,6 +24,12 @@ Returns authentication method with the specified unique name, or a 404 (NOT FOUN
 ### GET /api/protected/users
 Returns list of all users.
 Must be an admin user.
+#### Example:
+#### URL: 
+https://localhost:8443/eurekaclinical-user-service/api/protected/users
+#### Return: 
+[{"type":"LOCAL","id":1,"username":"superuser","roles":[1,2],"created":null,"active":true,"firstName":"super","lastName":"user","fullName":"Superuser","email":"no-reply@localhost","organization":"N/A","lastLogin":1483982872983,"title":null,"department":null,"loginType":"INTERNAL","verified":true,"verificationCode":null,"password":"","passwordExpiration":}]
+
 
 ### GET /api/protected/users/{id}
 Returns user with the specified numerical id, or a 404 (NOT FOUND) status code if no user exists with the specified id.
