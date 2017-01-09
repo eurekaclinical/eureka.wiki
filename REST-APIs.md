@@ -1,12 +1,16 @@
 The page documents the REST API calls for the Eureka! Services layer.
 
-## Supported authentication methods
-https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods
-Return:
-[{"id":1,"name":"LOCAL","description":"Stored within Eureka!"},{"id":2,"name":"LDAP","description":"Managed by an LDAP server"},{"id":3,"name":"OAUTH","description":"Managed by an OAuth provider"}]
+## Supported authentication methods /api/protected/authenticationmethods
+Returns a list of authentication methods
+e.g.
+URL:    https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods
+Return: [{"id":1,"name":"LOCAL","description":"Stored within Eureka!"},{"id":2,"name":"LDAP","description":"Managed by an LDAP server"},{"id":3,"name":"OAUTH","description":"Managed by an OAuth provider"}]
 
 ### GET /api/protected/authenticationmethods/{id}
 Returns authentication method with the specified numerical id, or a 404 (NOT FOUND) status code if no authentication method exists with the specified id.
+e.g.
+URL:    https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods/1
+Return: {"id":1,"name":"LOCAL","description":"Stored within Eureka!"}
 
 ### GET /api/protected/authenticationmethods/byname/{name}
 Returns authentication method with the specified unique name, or a 404 (NOT FOUND) status code if no authentication method exists with the specified name.
