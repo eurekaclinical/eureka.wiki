@@ -1,17 +1,16 @@
 The page documents the REST API calls for the Eureka! Services layer.
 
-## Password resets
-
-### POST /passwordreset/{username}
-Submits a password reset request for the user with the specified username.
-Returns nothing.
-
 ## User role information
 
 ### GET /api/protected/roles/{id}
 Gets the role with the specified numerical id, or a 404 (NOT FOUND) status code if no role exists with the specified id.
 Returns the corresponding role.
 Must be an admin user.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/roles
+#### Return: 
+[{"id":1,"name":"researcher"},{"id":2,"name":"admin"}]
 
 ### GET /api/protected/roles
 Gets a list of all roles.
