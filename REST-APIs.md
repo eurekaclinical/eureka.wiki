@@ -113,17 +113,6 @@ https://localhost:8443/eureka-services/api/protected/frequencytypes/byname/at%20
 #### Return: 
 {"id":1,"name":"at least","description":"at least","rank":1,"default":true}
 
-## OAuth providers
-
-### GET /api/protected/oauthproviders
-Returns a list of the possible OAuth providers.
-
-### GET /api/protected/oauthproviders/{id}
-Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider with the specified id is supported.
-
-### GET /api/protected/oauthproviders/byname/{name}
-Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified name.
-
 ## Temporal relation operators
 
 ### GET /api/protected/relationops
