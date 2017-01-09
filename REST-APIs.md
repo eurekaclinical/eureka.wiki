@@ -11,9 +11,11 @@ https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationm
 
 ### GET /api/protected/authenticationmethods/{id}
 Returns authentication method with the specified numerical id, or a 404 (NOT FOUND) status code if no authentication method exists with the specified id.
-e.g.
-URL:    https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods/1
-Return: {"id":1,"name":"LOCAL","description":"Stored within Eureka!"}
+#### Example:
+#### URL: 
+https://localhost:8443/eurekaclinical-user-service/api/protected/authenticationmethods/1
+#### Return: 
+{"id":1,"name":"LOCAL","description":"Stored within Eureka!"}
 
 ### GET /api/protected/authenticationmethods/byname/{name}
 Returns authentication method with the specified unique name, or a 404 (NOT FOUND) status code if no authentication method exists with the specified name.
