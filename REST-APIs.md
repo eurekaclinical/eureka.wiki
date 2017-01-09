@@ -28,6 +28,11 @@ Submits a job. If successful, returns URL representing the job.
 
 ### GET /api/protected/jobs/{id}
 Gets the job with the specified numerical unique id.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/jobs/1
+#### Return: 
+{"id":1,"startTimestamp":1483992452240,"sourceConfigId":"Spreadsheet","destinationId":"Load into i2b2 on localhost with Eureka ontology","username":"superuser","status":"COMPLETED","jobEvents":[{"id":1,"status":"STARTED","exceptionStackTrace":null,"timeStamp":1483992452303,"message":"Processing started"},{"id":2,"status":"COMPLETED","exceptionStackTrace":null,"timeStamp":1483992511412,"message":"Processing completed without error"}],"links":[],"getStatisticsSupported":false,"finishTimestamp":1483992511412}
 
 ### GET /api/protected/jobs[?order=asc|desc]
 Gets all jobs for the current user.
