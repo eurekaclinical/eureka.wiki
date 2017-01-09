@@ -30,11 +30,15 @@ https://localhost:8443/eurekaclinical-user-service/api/protected/users
 #### Return: 
 [{"type":"LOCAL","id":1,"username":"superuser","roles":[1,2],"created":null,"active":true,"firstName":"super","lastName":"user","fullName":"Superuser","email":"no-reply@localhost","organization":"N/A","lastLogin":1483982872983,"title":null,"department":null,"loginType":"INTERNAL","verified":true,"verificationCode":null,"password":"","passwordExpiration":}]
 
-
 ### GET /api/protected/users/{id}
 Returns user with the specified numerical id, or a 404 (NOT FOUND) status code if no user exists with the specified id.
 If an admin user, can call with any valid user id.
 If a regular user, can only call with the current user's id, or returns the 403 (FORBIDDEN) status code.
+#### Example:
+#### URL: 
+https://localhost:8443/eurekaclinical-user-service/api/protected/users/1
+#### Return: 
+[{"type":"LOCAL","id":1,"username":"superuser","roles":[1,2],"created":null,"active":true,"firstName":"super","lastName":"user","fullName":"Superuser","email":"no-reply@localhost","organization":"N/A","lastLogin":1483982872983,"title":null,"department":null,"loginType":"INTERNAL","verified":true,"verificationCode":null,"password":"","passwordExpiration":}]
 
 ### GET /api/protected/users/me
 Returns the currently logged in user.
