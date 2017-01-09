@@ -91,12 +91,27 @@ Returns nothing.
 
 ### GET /api/protected/frequencytypes
 Returns a list of possible frequency types in ascending order.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/frequencytypes
+#### Return: 
+[{"id":1,"name":"at least","description":"at least","rank":1,"default":true},{"id":2,"name":"first","description":"first","rank":2,"default":false}]
 
 ### GET /api/protected/frequencytypes/{id}
 Returns the frequency type with the specified numerical unique id, or a 404 (NOT FOUND) status code if no frequency type with the specified id is supported.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/frequencytypes/1
+#### Return: 
+{"id":1,"name":"at least","description":"at least","rank":1,"default":true}
 
 ### GET /api/protected/frequencytypes/byname/{name}
 Returns the frequency type with the specified unique name, or a 404 (NOT FOUND) status code if no frequency type exists with the specified name.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/frequencytypes/byname/at%20least
+#### Return: 
+{"id":1,"name":"at least","description":"at least","rank":1,"default":true}
 
 ## OAuth providers
 
