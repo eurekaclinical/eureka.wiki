@@ -42,6 +42,11 @@ https://localhost:8443/eurekaclinical-user-service/api/protected/users/1
 
 ### GET /api/protected/users/me
 Returns the currently logged in user.
+#### Example:
+#### URL: 
+https://localhost:8443/eurekaclinical-user-service/api/protected/users/me
+#### Return: 
+[{"type":"LOCAL","id":1,"username":"superuser","roles":[1,2],"created":null,"active":true,"firstName":"super","lastName":"user","fullName":"Superuser","email":"no-reply@localhost","organization":"N/A","lastLogin":1483982872983,"title":null,"department":null,"loginType":"INTERNAL","verified":true,"verificationCode":null,"password":"","passwordExpiration":}]
 
 ### POST /api/protected/users
 Creates a new user.
