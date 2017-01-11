@@ -13,3 +13,22 @@ Tasks included: Research table\grid with specific criteria, integrate table into
 ### Tree Directive
 Tasks included: Research ui based tree with specific criteria, integrate tree into app, make newly researched tree into a Directive for easy reuse.
 
+### File Upload Directive
+Tasks included: Research ui based file upload component with specific criteria, integrate file upload into app, make newly researched component into a Directive for easy reuse.
+
+### Main Page
+Tasks included: Make sure all UI elements on Main page are utilizing Angular.
+
+### Cohorts
+Tasks included: Make sure Cohorts is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive.
+
+### Phenotypes
+Tasks included: Make sure Phenotypes is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive.
+
+### Jobs
+Tasks included: Make sure Jobs is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive, replace file upload with new directive.
+
+### Help
+Tasks included: Make sure Help screen is utilizing Angular.
+
+
