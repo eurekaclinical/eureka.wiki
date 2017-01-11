@@ -31,4 +31,7 @@ Tasks included: Make sure Jobs is utilizing Angular, replace table with new dire
 ### Help
 Tasks included: Make sure Help screen is utilizing Angular.
 
+### Admin 
+Tasks included: Make sure Admin screens are utilizing Angular and working as expected. Includes Account Settings, Administration and login
+
 
