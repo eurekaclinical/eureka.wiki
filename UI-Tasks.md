@@ -2,36 +2,88 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 
 ### Analyze Build Process
-Tasks included: Removing unnecessary libraries, upgrading libraries to current\stable version, fixing dependency issues and troubleshoot slow build process. 
+<ul>
+<li>Remove unnecessary libraries</li>
+<li>upgrade libraries to current\stable version</li>
+<li>Fix dependency issues</li>
+<li>Troubleshoot slow build</li>
+</ul>
 
 ### Remove Angular Materials and replacing with Bootstrap
-Tasks included: Remove remaining traces of Angular Materials, replace all instances of UI components with Bootstrap, make sure app is responsive.
+<ul>
+<li>Remove remaining traces of Angular Materials</li>
+<li>Replace all instances of UI components with Bootstrap</li>
+<li>Make sure app is responsive</li>
+<li>Make sure app targets needed browsers</li>
+</ul>
 
 ### Table\Grid Directive
-Tasks included: Research table\grid with specific criteria, integrate table into app, make newly researched table\grid into a Directive for easy reuse.
+<ul>
+<li>Research table\grid with specific criteria</li>
+<li>Integrate table into app</li>
+<li>Make newly researched table\grid into a Directive for easy reuse</li>
+</ul>
 
 ### Tree Directive
-Tasks included: Research ui based tree with specific criteria, integrate tree into app, make newly researched tree into a Directive for easy reuse.
+<ul>
+<li>Research ui based tree with specific criteria</li>
+<li>Integrate tree into app</li>
+<li>Make newly researched tree into a Directive for easy reuse</li>
+</ul>
 
 ### File Upload Directive
-Tasks included: Research ui based file upload component with specific criteria, integrate file upload into app, make newly researched component into a Directive for easy reuse.
+<ul>
+<li>Research ui based file upload component with specific criteria</li>
+<li>Integrate file upload into app</li>
+<li>Make newly researched component into a Directive for easy reuse</li>
+</ul>
 
 ### Main Page
-Tasks included: Make sure all UI elements on Main page are utilizing Angular.
+<ul>
+<li>Make sure all UI elements on Main page are utilizing Angular</li>
+</ul>
 
 ### Cohorts
-Tasks included: Make sure Cohorts is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive.
+<ul>
+<li>Make sure Cohorts is utilizing Angular</li>
+<li>Replace table with new directive</li>
+<li>Make sure create and edit is working as desired</li>
+<li>Replace tree with new tree directive</li>
+</ul>
 
 ### Phenotypes
-Tasks included: Make sure Phenotypes is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive.
+<ul>
+<li>Make sure Phenotypes is utilizing Angular</li>
+<li>Replace table with new directive</li>
+<li>Make sure create and edit is working as desired</li>
+<li>Replace tree with new tree directive</li>
+</ul>
 
 ### Jobs
-Tasks included: Make sure Jobs is utilizing Angular, replace table with new directive, make sure create and edit is working as desired, replace tree with new tree directive, replace file upload with new directive.
+<ul>
+<li>Make sure Jobs is utilizing Angular</li>
+<li>Replace table with new directive</li>
+<li>Make sure create and edit is working as desired</li>
+<li>Replace tree with new tree directive</li>
+<li>Replace file upload with new directive</li>
+</ul>
 
 ### Help
-Tasks included: Make sure Help screen is utilizing Angular.
+<ul>
+<li>Make sure Help screen is utilizing Angular</li>
+</ul>
 
 ### Admin 
-Tasks included: Make sure Admin screens are utilizing Angular and working as expected. Includes Account Settings, Administration and login
+<ul>
+<li>Make sure Account Settings is utilizing Angular and working as expected</li>
+<li>Make sure Administration is utilizing Angular and working as expected</li>
+<li>Make sure login is utilizing Angular and working as expected</li>
+<li>Make sure Change Password is utilizing Angular and working as expected</li>
+</ul>
 
-
+### Misc items
+<ul>
+<li>Discuss upgrading Angular to version 1.5</li>
+<li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a></li>
+</ul>
+ 
