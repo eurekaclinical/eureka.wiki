@@ -221,11 +221,6 @@ https://localhost:8443/eureka-services/api/protected/timeunits/byname/day
 
 ### GET /api/protected/sourceconfig
 Gets a list of the available source configurations.
-#### Example:
-#### URL: 
-https://localhost:8443/eureka-services/api/protected/timeunits/byname/day
-#### Return: 
-{"id":1,"name":"day","description":"days","rank":3,"default":true}
 
 ### GET /api/protected/sourceconfig/{id}
 Returns the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
@@ -240,6 +235,11 @@ Returns the parameter names and values for the source configuration with the spe
 
 ### GET /api/protected/phenotypes[?summarize=yes|no]
 Returns the concepts accessible by the current user. Optionally, return each concept in a summarized form suitable for listing.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/phenotypes?summarize=yes
+#### Return: 
+[]
 
 ### GET /api/protected/phenotypes/{key}[?summarize=yes|no]
 Returns the concept with the specified key, or the 404 (NOT FOUND) status code if no such concept exists. Optionally, return each concept in a summarized form suitable for listing.
