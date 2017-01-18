@@ -143,39 +143,89 @@ https://localhost:8443/eureka-services/api/protected/relationops/byname/before
 
 ### GET /api/protected/thresholdsops
 Gets a list of the supported value threshold operators.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/thresholdsops
+#### Return: 
+[{"id":1,"name":"any","description":"any"},{"id":2,"name":"all","description":"all"}]
 
 ### GET /api/protected/thresholdsops/{id}
 Returns the value threshold operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value threshold operator exists with the specified id.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/thresholdsops/1
+#### Return: 
+{"id":1,"name":"any","description":"any"}
 
 ### GET /api/protected/thresholdsops/byname/{name}
 Returns the value threshold operator with the specified unique name, or a 404 (NOT FOUND) status code if no value threshold operator with the specified name is supported.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/thresholdsops/byname/any
+#### Return: 
+{"id":1,"name":"any","description":"any"}
 
 ## Value comparators
 
 ### GET /api/protected/valuecomps
 Gets a list of the supported value comparators in rank order.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/valuecomps
+#### Return: 
+[{"id":5,"name":"<","description":"less than","threshold":"UPPER_ONLY","rank":1},{"id":6,"name":"<=","description":"less than or equal to","threshold":"UPPER_ONLY","rank":2},{"id":1,"name":"=","description":"equals","threshold":"BOTH","rank":3},{"id":2,"name":"not=","description":"not equals","threshold":"BOTH","rank":4},{"id":3,"name":">","description":"greater than","threshold":"LOWER_ONLY","rank":5},{"id":4,"name":">=","description":"greater than or equal to","threshold":"LOWER_ONLY","rank":6}]
 
 ### GET /api/protected/valuecomps/{id}
 Returns the value comparator operator with the specified numerical unique id, or a 404 (NOT FOUND) status code if no value comparator operator exists with the specified id.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/valuecomps/1
+#### Return: 
+{"id":1,"name":"=","description":"equals","threshold":"BOTH","rank":3}
 
 ### GET /api/protected/valuecomps/byname/{name}
 Returns the value comparator operator with the specified unique name, or a 404 (NOT FOUND) status code if no value comparator operator with the specified name is supported.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/valuecomps/byname/=
+#### Return: 
+{"id":1,"name":"=","description":"equals","threshold":"BOTH","rank":3}
 
 ## Time units
 
 ### GET /api/protected/timeunits
 Gets a list of the supported time units in rank order.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/timeunits
+#### Return: 
+[{"id":3,"name":"minute","description":"minutes","rank":1,"default":false},{"id":2,"name":"hour","description":"hours","rank":2,"default":false},{"id":1,"name":"day","description":"days","rank":3,"default":true}]
 
 ### GET /api/protected/timeunits/{id}
 Returns the time unit with the specified numerical unique id, or a 404 (NOT FOUND) status code if no time unit exists with the specified id.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/timeunits/1
+#### Return: 
+{"id":1,"name":"day","description":"days","rank":3,"default":true}
 
 ### GET /api/protected/timeunits/byname/{name}
 Returns the time unit with the specified unique name, or a 404 (NOT FOUND) status code if no time unit with the specified name is supported.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/timeunits/byname/day
+#### Return: 
+{"id":1,"name":"day","description":"days","rank":3,"default":true}
 
 ## Source configs
 
 ### GET /api/protected/sourceconfig
 Gets a list of the available source configurations.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/timeunits/byname/day
+#### Return: 
+{"id":1,"name":"day","description":"days","rank":3,"default":true}
 
 ### GET /api/protected/sourceconfig/{id}
 Returns the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
