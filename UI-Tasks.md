@@ -3,10 +3,10 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Analyze Build Process
 <ul>
-<li>Remove unnecessary libraries</li>
-<li>upgrade libraries to current\stable version</li>
-<li>Fix dependency issues</li>
-<li>Troubleshoot slow build</li>
+<li>Remove unnecessary libraries - <b>In process</b></li>
+<li>upgrade libraries to current\stable version - <b>In process</b></li>
+<li>Fix dependency issues - <b>In process</b></li>
+<li>Troubleshoot slow build - <b>In process</b></li>
 </ul>
 
 ### Remove Angular Materials and replacing with Bootstrap
@@ -83,7 +83,9 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Misc items
 <ul>
-<li>Discuss upgrading Angular to version 1.5</li>
+<strike><li>Discuss upgrading Angular to version 1.5</li>DONE</strike>
+<strike><li>Upgrade Angular to version 1.5</li>DONE</strike>
+<strike><li>Add Angular Bootstrap UI</li>DONE</strike>
 <li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a></li>
 </ul>
  
