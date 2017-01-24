@@ -227,6 +227,11 @@ Returns the source configuration with the specified numerical unique id, or the 
 
 ### GET /api/protected/sourceconfig/parameters/list
 Gets a list of the available source configurations' parameter names and values.
+#### Example:
+#### URL: 
+https://localhost:8443/eureka-services/api/protected/sourceconfig/parameters/list
+#### Return: 
+[{"id":"Spreadsheet","name":"Spreadsheet","uploads":[{"name":"Eureka Spreadsheet Data Source Backend","sourceId":null,"acceptedMimetypes":["application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],"sampleUrl":"../docs/sample.xlsx","required":true}]}]
 
 ### GET /api/protected/sourceconfig/parameters/{id}
 Returns the parameter names and values for the source configuration with the specified numerical unique id, or the 404 (NOT FOUND) status code if no source configuration with that id exists that is accessible by the current user.
