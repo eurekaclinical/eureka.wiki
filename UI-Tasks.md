@@ -3,9 +3,9 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Analyze Build Process
 <ul>
-<li>Remove unnecessary libraries - <b>In process</b></li>
+<strike><li>Remove unnecessary libraries - <b>Done</b></li></strike>
 <li>upgrade libraries to current\stable version - <b>In process</b></li>
-<li>Fix dependency issues - <b>In process</b></li>
+<strike><li>Fix dependency issues - <b>Done</b></li></strike>
 <li>Troubleshoot slow build - <b>In process</b></li>
 </ul>
 
@@ -19,7 +19,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Table\Grid Directive
 <ul>
-<li>Research table\grid with specific criteria</li>
+<li>Research table\grid with specific criteria - <b>In process</b></li>
 <li>Integrate table into app</li>
 <li>Make newly researched table\grid into a Directive for easy reuse</li>
 </ul>
