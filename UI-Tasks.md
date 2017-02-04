@@ -86,6 +86,6 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <strike><li>Discuss upgrading Angular to version 1.5</li>DONE</strike>
 <strike><li>Upgrade Angular to version 1.5</li>DONE</strike>
 <strike><li>Add Angular Bootstrap UI</li>DONE</strike>
-<li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a></li>
+<li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a> - <b>In process</b></li>
 </ul>
  
