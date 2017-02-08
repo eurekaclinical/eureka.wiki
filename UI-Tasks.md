@@ -4,7 +4,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 ### Analyze Build Process
 <ul>
 <strike><li>Remove unnecessary libraries - <b>Done</b></li></strike>
-<li>upgrade libraries to current\stable version - <b>In process</b></li>
+<strike><li>upgrade libraries to current\stable version - <b>Done</b></li></strike>
 <strike><li>Fix dependency issues - <b>Done</b></li></strike>
 <li>Troubleshoot slow build - <b>In process</b></li>
 </ul>
