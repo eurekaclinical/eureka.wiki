@@ -20,8 +20,8 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 ### Table\Grid Directive
 <ul>
 <li>Research table\grid with specific criteria - <b>In process</b></li>
-<li>Integrate table into app</li>
-<li>Make newly researched table\grid into a Directive for easy reuse</li>
+<li>Integrate table into app - <b>In process</b></li>
+<li>Make newly researched table\grid into a Directive for easy reuse - <b>In process</b></li>
 </ul>
 
 ### Tree Directive
