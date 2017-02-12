@@ -6,7 +6,13 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <strike><li>Remove unnecessary libraries - <b>Done</b></li></strike>
 <strike><li>upgrade libraries to current\stable version - <b>Done</b></li></strike>
 <strike><li>Fix dependency issues - <b>Done</b></li></strike>
-<li>Troubleshoot slow build - <b>In process</b></li>
+<strike><li>Troubleshoot slow build - <b>Done see gulp file rewrite</b></li></strike>
+</ul>
+
+### Rewrite Gulp file
+<ul>
+<li>Rewrite Gulp file to only include necessary items - <b>In process</b></li>
+<li>Test</li>
 </ul>
 
 ### Remove Angular Materials and replacing with Bootstrap
