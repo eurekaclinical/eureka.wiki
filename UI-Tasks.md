@@ -32,7 +32,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Tree Directive
 <ul>
-<li>Research ui based tree with specific criteria</li>
+<li>Research ui based tree with specific criteria - <b>In process</b></li>
 <li>Integrate tree into app</li>
 <li>Make newly researched tree into a Directive for easy reuse</li>
 </ul>
