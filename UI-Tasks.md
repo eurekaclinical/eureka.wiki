@@ -11,13 +11,13 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Rewrite Gulp file
 <ul>
-<li>Rewrite Gulp file to only include necessary items - <b>In process</b></li>
-<li>Test</li>
+<strike><li>Rewrite Gulp file to only include necessary items - <b>Done</b></li></strike>
+<strike><li>Test - <b>Done</b></li></strike>
 </ul>
 
 ### Remove Angular Materials and replacing with Bootstrap
 <ul>
-<li>Remove remaining traces of Angular Materials</li>
+<li>Remove remaining traces of Angular Materials - <b> In process</b></li>
 <li>Replace all instances of UI components with Bootstrap</li>
 <li>Make sure app is responsive</li>
 <li>Make sure app targets needed browsers</li>
@@ -25,7 +25,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Table\Grid Directive
 <ul>
-<li>Research table\grid with specific criteria - <b>In process</b></li>
+<strike><li>Research table\grid with specific criteria - <b>Done</b></li></strike>
 <li>Integrate table into app - <b>In process</b></li>
 <li>Make newly researched table\grid into a Directive for easy reuse - <b>In process</b></li>
 </ul>
@@ -92,6 +92,6 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <strike><li>Discuss upgrading Angular to version 1.5</li>DONE</strike>
 <strike><li>Upgrade Angular to version 1.5</li>DONE</strike>
 <strike><li>Add Angular Bootstrap UI</li>DONE</strike>
-<li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a> - <b>In process</b></li>
+<strike><li>Grids/tables to evaluate <a href="https://lorenzofox3.github.io/smart-table-website/#top">SmartTable</a>, <a href="http://ui-grid.info/">ui-grid</a> and <a href="http://ng-table.com/#/"> ng-table</a> - <b>Done</b></li></strike>
 </ul>
  
