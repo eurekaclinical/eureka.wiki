@@ -26,7 +26,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 ### Table\Grid Directive
 <ul>
 <strike><li>Research table\grid with specific criteria - <b>Done</b></li></strike>
-<li>Integrate table into app - <b>In process</b></li>
+<strike><li>Integrate table into app - <b>Done</b></li></strike>
 <li>Make newly researched table\grid into a Directive for easy reuse - <b>In process</b></li>
 </ul>
 
@@ -51,16 +51,16 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Cohorts
 <ul>
-<li>Make sure Cohorts is utilizing Angular</li>
-<li>Replace table with new directive</li>
+<strike><li>Make sure Cohorts is utilizing Angular</li> - <b>Done</b></li></strike>
+<strike><li>Replace table with new directive - <b>Done</b></li></strike>
 <li>Make sure create and edit is working as desired</li>
 <li>Replace tree with new tree directive</li>
 </ul>
 
 ### Phenotypes
 <ul>
-<li>Make sure Phenotypes is utilizing Angular</li>
-<li>Replace table with new directive</li>
+<strike><li>Make sure Phenotypes is utilizing Angular</li> - <b>Done</b></li></strike>
+<strike><li>Replace table with new directive</li> - <b>Done</b></li></strike>
 <li>Make sure create and edit is working as desired</li>
 <li>Replace tree with new tree directive</li>
 </ul>
