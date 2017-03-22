@@ -32,8 +32,8 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Tree Directive
 <ul>
-<li>Research ui based tree with specific criteria - <b>In process</b></li>
-<li>Integrate tree into app</li>
+<strike><li>Research ui based tree with specific criteria - <b>Done</b></li></strike>
+<li>Integrate tree into app - <b>In process</b></li>
 <li>Make newly researched tree into a Directive for easy reuse</li>
 </ul>
 
@@ -53,16 +53,16 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <ul>
 <strike><li>Make sure Cohorts is utilizing Angular</li> - <b>Done</b></li></strike>
 <strike><li>Replace table with new directive - <b>Done</b></li></strike>
-<li>Make sure create and edit is working as desired</li>
-<li>Replace tree with new tree directive</li>
+<li>Make sure create and edit is working as desired - <b>In process</b> </li>
+<li>Replace tree with new tree directive - <b>In process</b></li>
 </ul>
 
 ### Phenotypes
 <ul>
 <strike><li>Make sure Phenotypes is utilizing Angular</li> - <b>Done</b></li></strike>
 <strike><li>Replace table with new directive</li> - <b>Done</b></li></strike>
-<li>Make sure create and edit is working as desired</li>
-<li>Replace tree with new tree directive</li>
+<li>Make sure create and edit is working as desired - <b>In process</b></li>
+<li>Replace tree with new tree directive - <b>In process</b></li>
 </ul>
 
 ### Jobs
