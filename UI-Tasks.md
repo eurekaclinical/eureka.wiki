@@ -27,7 +27,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <ul>
 <strike><li>Research table\grid with specific criteria - <b>Done</b></li></strike>
 <strike><li>Integrate table into app - <b>Done</b></li></strike>
-<li>Make newly researched table\grid into a Directive for easy reuse - <b>Done ng-table is already reusable</b></li>
+<strike><li>Make newly researched table\grid into a Directive for easy reuse - <b>Done ng-table is already reusable</b></li></strike>
 </ul>
 
 ### Tree Directive
