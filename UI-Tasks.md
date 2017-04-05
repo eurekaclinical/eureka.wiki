@@ -17,7 +17,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 
 ### Remove Angular Materials and replacing with Bootstrap
 <ul>
-<li>Remove remaining traces of Angular Materials - <b> In process</b></li>
+<strike><li>Remove remaining traces of Angular Materials - <b> Done</b></li></strike>
 <li>Replace all instances of UI components with Bootstrap</li>
 <li>Make sure app is responsive</li>
 <li>Make sure app targets needed browsers</li>
@@ -27,14 +27,14 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <ul>
 <strike><li>Research table\grid with specific criteria - <b>Done</b></li></strike>
 <strike><li>Integrate table into app - <b>Done</b></li></strike>
-<li>Make newly researched table\grid into a Directive for easy reuse - <b>In process</b></li>
+<li>Make newly researched table\grid into a Directive for easy reuse - <b>Done ng-table is already reusable</b></li>
 </ul>
 
 ### Tree Directive
 <ul>
 <strike><li>Research ui based tree with specific criteria - <b>Done</b></li></strike>
 <li>Integrate tree into app - <b>In process</b></li>
-<li>Make newly researched tree into a Directive for easy reuse</li>
+<strike><li>Make newly researched tree into a Directive for easy reuse <b>Done</b></li></strike>
 </ul>
 
 ### File Upload Directive
