@@ -54,7 +54,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <strike><li>Make sure Cohorts is utilizing Angular</li> - <b>Done</b></li></strike>
 <strike><li>Replace table with new directive - <b>Done</b></li></strike>
 <li>Make sure create and edit is working as desired - <b>In process</b> </li>
-<li>Replace tree with new tree directive - <b>In process</b></li>
+<strike><li>Replace tree with new tree directive - <b>Done</b></li></strike>
 </ul>
 
 ### Phenotypes
