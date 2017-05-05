@@ -18,9 +18,9 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 ### Remove Angular Materials and replacing with Bootstrap
 <ul>
 <strike><li>Remove remaining traces of Angular Materials - <b> Done</b></li></strike>
-<li>Replace all instances of UI components with Bootstrap</li>
-<li>Make sure app is responsive</li>
-<li>Make sure app targets needed browsers</li>
+<strike><li>Replace all instances of UI components with Bootstrap<b>Done</b></li></strike>
+<strike><li>Make sure app is responsive</li><b>Done</b></li></strike>
+<strike><li>Make sure app targets needed browsers</li><b>Done</b></li></strike>
 </ul>
 
 ### Table\Grid Directive
@@ -33,7 +33,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 ### Tree Directive
 <ul>
 <strike><li>Research ui based tree with specific criteria - <b>Done</b></li></strike>
-<li>Integrate tree into app - <b>In process</b></li>
+<strike><li>Integrate tree into app - <b>In process<b>Done</b></li></strike>
 <strike><li>Make newly researched tree into a Directive for easy reuse <b>Done</b></li></strike>
 </ul>
 
@@ -62,7 +62,7 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <strike><li>Make sure Phenotypes is utilizing Angular</li> - <b>Done</b></li></strike>
 <strike><li>Replace table with new directive</li> - <b>Done</b></li></strike>
 <li>Make sure create and edit is working as desired - <b>In process</b></li>
-<li>Replace tree with new tree directive - <b>In process</b></li>
+<strike><li>Replace tree with new tree directive -<b>Done</b></li></strike>
 </ul>
 
 ### Jobs
