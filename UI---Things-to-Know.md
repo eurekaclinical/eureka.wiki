@@ -10,3 +10,6 @@ This page will contain information on how to use the new tree component and rema
 <ul>
 <li>Tree component one is a directive. To use the directive  </li>
 <code>&lt;tree-component current-memeber-list="newCohort.memberList"&gt;&lt;/tree-component&gt;</code> 
+<li>You will need to pass a value to current-member-list.  The value will need to be an array(newCohort.memberList is an array).  The memberList value is an array that binds to the tree component.
+  The variable will hold the items added to the tree or removed from the tree.</li>
+<li>Tree component one is a directive. To use the directive  </li>
