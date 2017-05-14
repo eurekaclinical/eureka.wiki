@@ -9,4 +9,4 @@ This page will contain information on how to use the new tree component and rema
 ### Tree Component Directive
 <ul>
 <li>Tree component one is a directive. To use the directive  </li>
-<code>&lt;section&gt;&lt;/section&gt;</code> 
+<code>&lt;tree-component&gt;&lt;/tree-component&gt;</code> 
