@@ -34,6 +34,6 @@ This version of the tree component also compensates for dynamic values too used 
 ### Phenotypes - Things to know
 <ul>
 <li>All types of Phenotypes for create should be working </li>
-<li>Edit is not working but code is stubbed out to work like create.  The edit data is returning and populating the correct object.  The remaining code is to map to the correct field.  Once the mapping is correct the edit will update and save</li>
+<li>Edit is not working but code is stubbed out to work like create.  The edit data is returning and populating the correct object.  The remaining code is to map to the correct fields.  Once the mapping is correct the edit will update and save</li>
 </ul>
 
