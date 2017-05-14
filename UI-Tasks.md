@@ -61,8 +61,9 @@ This page contains all tasks relating to the update of the Eureka! UI.  This doc
 <ul>
 <strike><li>Make sure Phenotypes is utilizing Angular</li> - <b>Done</b></li></strike>
 <strike><li>Replace table with new directive</li> - <b>Done</b></li></strike>
-<li>Make sure create and edit is working as desired - <b>In process</b></li>
-<strike><li>Replace tree with new tree directive -<b>Done</b></li></strike>
+<strike><li>Make sure create is working as desired - <b>Done</b></li></strike>
+<li>Make sure edit is working as desired - <b>In process needs to be finished</b></li>
+<strike><li>Replace tree with new tree directive,  -<b>Done not using directive but new tree component</b></li></strike>
 </ul>
 
 ### Jobs
