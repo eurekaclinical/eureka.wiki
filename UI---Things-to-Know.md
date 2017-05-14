@@ -10,6 +10,16 @@ This page will contain information on how to use the new tree component and rema
 <ul>
 <li>Tree component one is a directive. To use the directive  </li>
 <code>&lt;tree-component current-memeber-list="newCohort.memberList"&gt;&lt;/tree-component&gt;</code> 
-<li>You will need to pass a value to current-member-list.  The value will need to be an array(newCohort.memberList is an array).  The memberList value is an array that binds to the tree component.
+<li>You will need to pass a value to current-member-list.  The value will need to be an array(newCohort.memberList is an empty array).  The memberList value is an array that binds to the tree component.
   The variable will hold the items added to the tree or removed from the tree.</li>
-<li>Tree component one is a directive. To use the directive  </li>
+<li>The table will render after adding the empty array.  Nothing more is needed</li>
+<li>How to get access to the values that you add or remove from the tree?  The values will be automatically binded to the empty array you created in your controller(newCohort.memberList).  Memberlist is your handle to do whatever you like with the items added/removed from your tree </li>
+
+### Tree Component 2
+<ul>
+<li>Tree component two is not a directive.  This tree is used in the Phenotypes views(create/edit).  The reason behind this was because Cohorts and Phenotypes to save and create take different values </li>
+<li>The tree component works the same, except it is not packaged in an html tag and to access the values in the tree there is a variable named myList.  The myList variable is an array that holds all the values for the tree.</li>
+<li>
+This version of the tree component also compensates for dynamic values too used in Sequence and Threshold
+</li>
+
