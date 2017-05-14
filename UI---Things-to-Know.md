@@ -8,5 +8,18 @@ This page will contain information on how to use the new tree component and rema
 
 ### Tree Component Directive
 <ul>
-<li>Tree component one is a directive. To use the directive <tree-component> </li>
+<li>Tree component one is a directive. To use the directive ```html
+<h2>Example of code</h2>
+
+<pre>
+    <div class="container">
+        <div class="block two first">
+            <h2>Your title</h2>
+            <div class="wrap">
+            //Your content
+            </div>
+        </div>
+    </div>
+</pre>
+```</li>
 </ul>
