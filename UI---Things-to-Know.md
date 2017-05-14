@@ -14,7 +14,7 @@ This page will contain information on how to use the new tree component and rema
   The variable will hold the items added to the tree or removed from the tree.</li>
 <li>The table will render after adding the empty array.  Nothing more is needed</li>
 <li>How to get access to the values that you add or remove from the tree?  The values will be automatically binded to the empty array you created in your controller(newCohort.memberList).  Memberlist is your handle to do whatever you like with the items added/removed from your tree </li>
-
+</ul>
 ### Tree Component 2
 <ul>
 <li>Tree component two is not a directive.  This tree is used in the Phenotypes views(create/edit).  The reason behind this was because Cohorts and Phenotypes to save and create take different values </li>
